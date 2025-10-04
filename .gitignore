@@ -1,0 +1,5 @@
+text
+audio
+.venv
+tts_batch/__pycache__
+.DS_Store
